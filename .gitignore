@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Next.js
+.next/
+.next/cache/
+
+# Misc
+*.swp
+*.swo
+*.tmp
+
+# Generated
+.next/static/
+coverage/
+
+# Ignore local images/screenshots
+screencapture-*.png
+WhatsApp Image *.jpg
+
+# Avoid committing glTF binaries if large
+*.glb
+*.gltf
